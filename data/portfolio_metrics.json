@@ -1,0 +1,50 @@
+[
+  {
+    "repo_name": "systems-engineering-traceability-lab",
+    "layer": "foundation",
+    "status": "ready",
+    "automation_score": 92,
+    "documentation_score": 90,
+    "integration_links": 4
+  },
+  {
+    "repo_name": "autonomous-disaster-response-program-office",
+    "layer": "umbrella",
+    "status": "ready",
+    "automation_score": 94,
+    "documentation_score": 91,
+    "integration_links": 3
+  },
+  {
+    "repo_name": "federated-mbse-ecosystem",
+    "layer": "ecosystem",
+    "status": "ready",
+    "automation_score": 95,
+    "documentation_score": 93,
+    "integration_links": 3
+  },
+  {
+    "repo_name": "mbse-model-registry",
+    "layer": "model_governance",
+    "status": "ready",
+    "automation_score": 88,
+    "documentation_score": 89,
+    "integration_links": 4
+  },
+  {
+    "repo_name": "release-readiness-command-center",
+    "layer": "release_governance",
+    "status": "ready",
+    "automation_score": 90,
+    "documentation_score": 88,
+    "integration_links": 5
+  },
+  {
+    "repo_name": "autonomous-disaster-response-enterprise-platform",
+    "layer": "enterprise",
+    "status": "in_build",
+    "automation_score": 76,
+    "documentation_score": 68,
+    "integration_links": 3
+  }
+]
