@@ -1,6 +1,6 @@
 layer,repo_count,average_automation_score,average_documentation_score
 ecosystem,1,95.0,93.0
-enterprise,1,76.0,68.0
+enterprise,1,93.0,90.0
 foundation,1,92.0,90.0
 model_governance,1,88.0,89.0
 release_governance,1,90.0,88.0
